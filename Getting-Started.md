@@ -1,5 +1,3 @@
-# Getting Started
-
 ## Importing
 
 First, import the `ScoreCard` object to start using the library.
