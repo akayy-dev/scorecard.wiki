@@ -24,7 +24,7 @@ sc.search('New York University')
 
 `sc.search` will return a list of `College` objects.
 
-### Query a College
+## Query a College
 
 If you know a college by it's id, you can query that specific college.
 
